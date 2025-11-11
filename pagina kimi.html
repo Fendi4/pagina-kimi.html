@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Transforma tu Cuerpo en 30 Días con el Método TVT | 93% OFF</title>
+    <meta name="description" content="Únete al reto de 30 días Método TVT. Pierde peso, gana energía y recupera tu confianza sin dietas absurdas. Basado en neuroalimentación. ¡Inscríbete hoy!">
+    <link rel="icon" href="SIN FONDO-14.png" type="image/png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 900; /* Black weight for titles */
+        }
+        /* Colores Personalizados */
+        :root {
+            --color-primary: #2A4D8D;
+            --color-secondary: #4CAF50;
+            --color-accent: #FF6B00;
+            --color-accent-dark: #E66000;
+        }
+        .bg-primary { background-color: var(--color-primary); }
+        .bg-secondary { background-color: var(--color-secondary); }
+        .bg-accent { background-color: var(--color-accent); }
+        .hover\:bg-accent-dark:hover { background-color: var(--color-accent-dark); }
+        .text-primary { color: var(--color-primary); }
+        .text-secondary { color: var(--color-secondary); }
+        .text-accent { color: var(--color-accent); }
+        .border-accent { border-color: var(--color-accent); }
+
+        /* Animación para botones CTA */
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255, 107, 0, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 107, 0, 0); }
+        }
+        
+        /* Estilos para el Header Fijo (Sticky) */
+        #sticky-header {
+            transition: all 0.3s ease-in-out;
+        }
+        
+        /* Estilos para Swiper.js */
+        .swiper-container {
+            width: 100%;
+            padding-bottom: 50px; /* Espacio para paginación */
+        }
+        .swiper-slide {
+            box-sizing: border-box;
+            height: auto;
+        }
+        .swiper-pagination-bullet-active {
+            background: var(--color-accent) !important;
+        }
+        .swiper-button-next, .swiper-button-prev {
+            color: var(--color-accent) !important;
+        }
+
+        /* Estilos para el "Sello" de Garantía */
+        .guarantee-badge {
+            width: 150px;
+            height: 150px;
+            background: #f0fdf4; /* green-50 */
+            border: 4px dashed var(--color-secondary);
+            color: var(--color-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .guarantee-badge .days {
+            font-size: 3rem;
+            font-weight: 900;
+            display: block;
+        }
+
+        /* ===== ESTILOS PARA SECCIÓN DE BONOS EXCLUSIVOS ===== */
+        /* Fondo con estrellas animadas */
+        .stars-container {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(2px 2px at 20px 30px, white, transparent),
+                radial-gradient(2px 2px at 40px 70px, white, transparent),
+                radial-gradient(1px 1px at 90px 40px, white, transparent),
+                radial-gradient(1px 1px at 130px 80px, white, transparent),
+                radial-gradient(2px 2px at 160px 30px, white, transparent);
+            background-repeat: repeat;
+            background-size: 200px 100px;
+            animation: sparkle 20s linear infinite;
+        }
+
+        @keyframes sparkle {
+            from { transform: translateX(0); }
+            to { transform: translateX(200px); }
+        }
+
+        /* Animación para el texto GRATIS */
+        .pulse-green {
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Efecto hover en tarjetas */
+        .exclusive-bonus-card:hover {
+            box-shadow: 0 20px 40px rgba(255, 107, 0, 0.3);
+            transform: translateY(-5px) scale(1.02);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .exclusive-bonuses-section {
+                padding: 3rem 1rem;
+            }
+            
+            .exclusive-bonus-card {
+                margin-bottom: 2rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <header id="sticky-header" class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md transform -translate-y-full">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <img src="SIN FONDO-16.png" alt="Método TVT Logo" class="h-8 md:h-10" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';">
+            <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-sticky" class="hidden md:inline-block bg-accent hover:bg-accent-dark text-white font-bold py-2 px-6 rounded-lg shadow-lg transition-transform transform hover:scale-105 text-sm">
+                ¡Únete Ahora por Solo 30 USD!
+            </a>
+        </div>
+    </header>
+
+    <a href="https://wa.me/TUNUMERO?text=Hola,%20tengo%20una%20duda%20sobre%20el%20M%C3%A9todo%20TVT" target="_blank" class="fixed bottom-5 right-5 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg transition-transform hover:scale-110">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M10.5 3.5a7 7 0 0 0-7 7c0 1.23.32 2.38.89 3.4l-1.07 3.9a.5.5 0 0 0 .63.63l3.9-1.07A7 7 0 1 0 10.5 3.5zM15 11.5a.5.5 0 0 1-.5.5h-1.6a.5.5 0 0 1-.49-.4l-.22-1.1a.5.5 0 0 0-.28-.28l-1.1-.22a.5.5 0 0 1-.4-.49V7.5a.5.5 0 0 1 .5-.5h1.1a.5.5 0 0 1 .49.4l.22 1.1a.5.5 0 0 0 .28.28l1.1.22a.5.5 0 0 1 .4.49v1.6a.5.5 0 0 1-.5.5zM10 1a9 9 0 1 0 0 18 9 9 0 0 0 0-18z" />
+        </svg>
+    </a>
+
+    <section class="relative bg-black text-white min-h-screen flex items-center justify-center text-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="DSC02479.jpg" alt="Hombre y mujer transformados, entrenando con energía" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/000000/FFFFFF?text=Error+al+cargar+DSC02479.jpg';">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+        </div>
+        <div class="relative z-10 p-6 md:p-12 max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-black uppercase tracking-tight mb-4">
+                ¡Recupera tu Cuerpo Soñado en 30 Días con el Método TVT!
+            </h1>
+            <p class="text-lg md:text-2xl font-light mb-8">Sin Dietas Absurdas ni Cirugías. El reto de hombres y mujeres reales.</p>
+            <p class="mb-8 text-base md:text-lg max-w-3xl mx-auto">
+                Únete a las <span class="font-bold text-yellow-300">+132,700 personas</span> que han recuperado su confianza, energía y figura con el Método TVT de SantiFit.
+            </p>
+            <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-hero" class="inline-block bg-accent hover:bg-accent-dark text-white font-bold text-xl md:text-2xl py-4 px-10 rounded-lg shadow-lg transition-transform transform hover:scale-105 pulse-animation">
+                ¡Comienza Tu Transformación por Solo 30 USD!
+            </a>
+            <div class="mt-8">
+                <p class="uppercase text-yellow-300 font-semibold mb-2">¡Últimas Plazas con 93% de Descuento! La oferta expira en:</p>
+                <div id="countdown" class="text-4xl md:text-5xl font-bold tracking-wider" data-expire="24">
+                    <span>00</span>:<span>00</span>:<span>00</span>:<span>00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-6 bg-gray-100 border-b-2 border-t-2 border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="flex items-center justify-center">
+                    <span class="text-sm md:text-base font-semibold text-gray-700">Respaldado por <strong class="text-primary">Harvard</strong></span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <span class="text-sm md:text-base font-semibold text-gray-700">Recomendado por <strong class="text-primary">Andrea Valdiri</strong></span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <span class="text-sm md:text-base font-semibold text-gray-700"><strong class="text-secondary">+132,700</strong> Vidas Cambiadas</span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <span class="text-sm md:text-base font-semibold text-gray-700"><strong class="text-secondary">7 Días</strong> de Garantía Total</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-black text-gray-800">¿Harto/a de Sentirte Incómodo/a en tu Propio Cuerpo?</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Si has intentado todo (dietas, gimnasio, pastillas) sin resultados reales, no es tu culpa. Es hora de probar algo que SÍ funciona.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-left">
+                    <p class="text-lg text-gray-700 mb-6">¿Frustrado/a con dietas que te quitan la energía y te dejan con más ansiedad que antes? ¿Evitas fotos, reuniones o incluso momentos íntimos por la inseguridad que sientes con tu cuerpo?</p>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span><strong class="text-gray-900">Dietas que prometen todo</strong> y no cumplen nada, dejándote en un ciclo de culpa.</span>
+                        </li>
+                        <li class="flex items-start">
+                             <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span><strong class="text-gray-900">Ansiedad constante por la comida</strong>, sintiendo que es tu enemiga en lugar de tu aliada.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span><strong class="text-gray-900">Falta de energía para el día a día</strong>, afectando tu trabajo, tu familia y tu vida social.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://images.pexels.com/photos/317157/pexels-photo-317157.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Persona frustrada frente al espejo" class="rounded-lg shadow-2xl w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/CCCCCC/FFFFFF?text=Frustraci%C3%B3n';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-black text-primary">El Método TVT: Tu Transformación en 30 Días es REAL.</h2>
+            <p class="mt-4 text-lg text-gray-700 max-w-3xl mx-auto">
+                TVT no es otra dieta; es un reto de 30 días basado en <strong class="text-secondary">neuroalimentación y hábitos inteligentes</strong> que reprograman tu cuerpo y mente para quemar grasa de forma natural y sostenible.
+            </p>
+            <p class="mt-2 text-xl font-bold text-accent">Entra en tu ropa favorita en 7 días, logra tu cuerpo soñado en 30.</p>
+            
+            <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="DSC02517.jpg" alt="Entrenamientos Efectivos" class="w-full h-48 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/2A4D8D/FFFFFF?text=Error+DSC02517.jpg';">
+                    <div class="p-6 border-t-4 border-secondary">
+                        <h3 class="font-bold text-lg text-primary mb-2">Entrenamientos Efectivos</h3>
+                        <p class="text-gray-600">Rutinas cortas que puedes hacer en casa (con o sin equipo) para tonificar y acelerar tu metabolismo.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="DSC02240.jpg" alt="Quema de Grasa Acelerada" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https.pacehold.co/400x300/2A4D8D/FFFFFF?text=Error+DSC02240.jpg';">
+                    <div class="p-6 border-t-4 border-secondary">
+                        <h3 class="font-bold text-lg text-primary mb-2">Quema de Grasa Acelerada</h3>
+                        <p class="text-gray-600">Activa la quema de grasa natural de tu cuerpo, incluso mientras descansas, comiendo lo que te gusta.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="DSC02532.jpg" alt="Tonificación Muscular" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/2A4D8D/FFFFFF?text=Error+DSC02532.jpg';">
+                    <div class="p-6 border-t-4 border-secondary">
+                        <h3 class="font-bold text-lg text-primary mb-2">Planes para Hombres y Mujeres</h3>
+                        <p class="text-gray-600">Desarrolla músculo magro para un físico definido y fuerte, con planes adaptados a tus objetivos.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="DSC02378.jpg" alt="Energía y Resistencia" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/2A4D8D/FFFFFF?text=Error+DSC02378.jpg';">
+                     <div class="p-6 border-t-4 border-secondary">
+                        <h3 class="font-bold text-lg text-primary mb-2">Energía y Mentalidad</h3>
+                        <p class="text-gray-600">No solo cambiará tu cuerpo, cambiará tu mente. Siente una explosión de energía y confianza.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative rounded-lg shadow-2xl overflow-hidden cursor-pointer">
+                    <img src="Imagen de WhatsApp 2024-10-08 a las 10.31.16_14e1b1f4.jpg" alt="Testimonio en video antes y después" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/CCCCCC/FFFFFF?text=Error+Testimonio+Video';">
+                    <div class="absolute inset-0 bg-black opacity-40"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white opacity-80" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <div class="absolute bottom-4 left-4 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded">TESTIMONIO REAL</div>
+                </div>
+                <div class="text-left">
+                    <h2 class="text-3xl md:text-4xl font-black text-gray-800">"¡De 78kg a 71kg y mi abdomen se redujo 10cm!"</h2>
+                    <p class="mt-4 text-xl text-gray-700 italic">"¡He visto bastantes cambios! Estaba pesando 78 kg, ahora estoy en 71 kg. Mi abdomen medía 86 cm y ahora mide 76 cm. Los cambios físicos son notorios. ¡Muchas gracias por el asesoramiento y por este plan!"</p>
+                    <p class="mt-4 font-bold text-primary text-lg">- Testimonio en Video</p>
+                    <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-video" class="mt-6 inline-block bg-accent hover:bg-accent-dark text-white font-bold text-xl py-4 px-10 rounded-lg shadow-lg transition-transform transform hover:scale-105">
+                        ¡Yo Quiero Esos Resultados!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-black text-gray-800">Imagina una Nueva Versión de Ti: Con Confianza, Energía y Libertad.</h2>
+            <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Esto no se trata solo de perder peso, se trata de ganar vida.</p>
+            <div class="mt-12 grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-white rounded-lg shadow-lg">
+                    <div class="flex items-center justify-center h-20 w-20 mx-auto bg-green-100 rounded-full mb-4">
+                        <svg class="w-10 h-10 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary">Recupera tu Confianza</h3>
+                    <p class="text-gray-600 mt-2">Ponte esa ropa que amas y siéntete increíble en tu propia piel. Vuelve a ser la protagonista de tu vida.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-lg shadow-lg">
+                    <div class="flex items-center justify-center h-20 w-20 mx-auto bg-yellow-100 rounded-full mb-4">
+                       <svg class="w-10 h-10 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary">Energía que Desborda</h3>
+                    <p class="text-gray-600 mt-2">Despierta cada mañana con vitalidad y energía de sobra para disfrutar de tu familia, tu trabajo y tu pareja.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-lg shadow-lg">
+                     <div class="flex items-center justify-center h-20 w-20 mx-auto bg-blue-100 rounded-full mb-4">
+                        <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary">Libertad con la Comida</h3>
+                    <p class="text-gray-600 mt-2">Dile adiós a la culpa. Aprende a disfrutar la comida como una fuente de placer y nutrición, no como un enemigo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="py-16 md:py-24 bg-primary text-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-black">Historias Reales, Resultados Reales</h2>
+                <p class="mt-4 text-lg text-gray-300">Ellos ya lo lograron. Hombres y mujeres que tomaron la decisión.</p>
+                 <div class="mt-4 text-2xl font-bold text-yellow-300">+132,700 Transformaciones y Contando...</div>
+            </div>
+            
+            <div class="swiper-container testimonial-swiper max-w-3xl mx-auto">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide bg-white text-gray-800 rounded-lg shadow-2xl p-8 md:p-12">
+                        <img src="testimonio_hombre_telegram_1.jpg" alt="Testimonio de hombre" class="w-full h-auto rounded-lg mx-auto mb-4 border-4 border-secondary" onerror="this.onerror=null;this.src='https://placehold.co/500x300/CCCCCC/FFFFFF?text=Error+Testimonio+1';">
+                        <p class="text-lg italic mb-4">"Peso D1: 92Kg. Peso D30: 81.7Kg. ...vimos cambios no solo físicos sino mentales también. Cambiar hábitos y mentalidad no ha sido fácil, pero lo importante es dar el primer paso."</p>
+                        <p class="font-bold text-primary">- A.P. (Testimonio de Telegram)</p>
+                    </div>
+                     
+                    <div class="swiper-slide bg-white text-gray-800 rounded-lg shadow-2xl p-8 md:p-12">
+                        <img src="IMG_0864.PNG" alt="Testimonio de mujer" class="w-full h-auto rounded-lg mx-auto mb-4 border-4 border-secondary" onerror="this.onerror=null;this.src='https://placehold.co/500x300/CCCCCC/FFFFFF?text=Error+Testimonio+2';">
+                        <p class="text-lg italic mb-4">"Día #1: 64.5 kg. Día #30: 60 kg. Me encuentro muy Feliz y agradecida... en este reto encontré todo junto, sentir que están pendientes para apoyar y corregir, me ayudo a continuar motivada."</p>
+                        <p class="font-bold text-primary">- Testimonio Anónimo (Telegram)</p>
+                    </div>
+
+                    <div class="swiper-slide bg-white text-gray-800 rounded-lg shadow-2xl p-8 md:p-12">
+                        <img src="8.png" alt="Testimonio de hombre antes y después" class="w-full h-auto rounded-lg mx-auto mb-4 border-4 border-secondary" onerror="this.onerror=null;this.src='https://placehold.co/500x300/CCCCCC/FFFFFF?text=Error+Testimonio+4';">
+                        <p class="text-lg italic mb-4">"Los resultados son reales. Más energía, menos grasa y un cambio de mentalidad total. El apoyo del equipo marca toda la diferencia. ¡100% recomendado para quien esté dudando!"</p>
+                        <p class="font-bold text-primary">- Carlos M.</p>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-black text-gray-800">¿Qué Incluye el Reto TVT?</h2>
+            <p class="mt-4 text-xl font-bold text-accent">¡Mira todo lo que te llevas GRATIS con tu inscripción de $30 USD!</p>
+            
+            <div class="mt-12 border-4 border-accent rounded-lg p-6 md:p-10 shadow-2xl max-w-4xl mx-auto bg-gray-50">
+                
+                <ul class="space-y-5 text-left">
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Plan de Alimentación con actualizaciones cada 30 días</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 67 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Plan de entrenamiento según tus propias necesidades</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 67 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Acceso a la plataforma TVT</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 100 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Acceso a chequeo semanal</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 25 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Biblioteca de Ejercicios</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 50 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Revisión DIARIA de comidas</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 25 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Preguntas y respuestas para aclarar dudas</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 25 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Test de Evaluación Inicial</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 25 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Recordatorio diario para seguimiento y feedback</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 10 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg">
+                        <svg class="w-6 h-6 text-secondary mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-bold text-gray-800">Rutina de entrenamiento guiada de Lunes a Viernes</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-sm font-bold text-gray-500 line-through">Valorado en 50 USD</span>
+                            <span class="block text-sm font-bold text-secondary">(Hoy GRATIS)</span>
+                        </span>
+                    </li>
+                    <li class="flex items-center text-base md:text-lg border-t border-dashed border-gray-400 pt-5 mt-5">
+                        <svg class="w-6 h-6 text-accent mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1  1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"></path></svg>
+                        <span class="font-bold text-gray-800">Reconocimiento a los mejores resultados con sorpresas</span>
+                        <span class="ml-auto text-right flex-shrink-0 pl-2">
+                            <span class="text-xl font-black text-accent">INVALUABLE</span>
+                        </span>
+                    </li>
+                </ul>
+
+                <div class="mt-8 pt-8 border-t-2 border-dashed border-gray-400">
+                    <p class="text-xl md:text-2xl text-gray-600">VALOR REAL ESTIMADO: <span class="text-3xl font-bold line-through">$444 USD</span></p>
+                    <p class="text-2xl font-bold text-gray-800 mt-4">HOY POR SOLO:</p>
+                    <p class="text-7xl md:text-8xl font-black text-accent my-2">$30 <span class="text-4xl md:text-5xl">USD</span></p>
+                    <div class="inline-block bg-yellow-300 text-yellow-800 font-bold px-6 py-3 rounded-full text-lg shadow-lg">
+                        ¡ACCEDE HOY A TE VAS A TRANSFORMAR CON UN 93% DE DESCUENTO!
+                    </div>
+                    <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-bonus" class="mt-10 inline-block bg-accent hover:bg-accent-dark text-white font-bold text-2xl py-5 px-12 rounded-lg shadow-lg transition-transform transform hover:scale-105 pulse-animation">
+                        ¡Sí, Quiero Acceder con el 93% OFF!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECCIÓN DE BONOS EXCLUSIVOS INTEGRADA ===== -->
+    <section class="exclusive-bonuses-section py-16 md:py-24 bg-gradient-to-br from-gray-900 via-blue-900 to-gray-900 relative overflow-hidden">
+        <!-- Fondo con efecto de partículas -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="stars-container"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 max-w-6xl relative z-10">
+            <div class="text-center mb-12">
+                <h3 class="text-2xl md:text-4xl font-black uppercase text-accent mb-4 tracking-tight">
+                    PERO ESO NO ES TODO! TAMBIÉN TE LLEVARÁS LOS SIGUIENTES BONUS EXCLUSIVOS
+                </h3>
+                <p class="text-xl text-white font-semibold">que elevan tu experiencia</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Bono 1: Parada Técnica -->
+                <div class="exclusive-bonus-card bg-blue-900 rounded-lg shadow-2xl p-6 transform hover:scale-105 transition-all duration-300 border border-blue-700 hover:border-accent" data-tooltip="¡Mejora tu técnica al 50%!">
+                    <div class="text-center mb-4">
+                        <img src="https://kimi-web-img.moonshot.cn/img/fitnessindonesia.com/b024f67e919d4ff0463c10a996b8b54ca07def06.jpg" 
+                             alt="Bonus Parada Técnica 50% TVT" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <div class="bg-gray-800 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">PARADA TÉCNICA</h4>
+                        <p class="text-gray-300 text-sm mb-4">Mejora tu técnica al 50% con coaching personalizado</p>
+                        <div class="text-center">
+                            <span class="text-gray-400 line-through text-lg">Valorado en 27 USD</span>
+                            <div class="bg-green-500 text-white font-bold px-4 py-2 rounded-lg inline-block mt-2 pulse-green">
+                                Hoy GRATIS
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bono 2: Acompañamiento Profesional -->
+                <div class="exclusive-bonus-card bg-blue-900 rounded-lg shadow-2xl p-6 transform hover:scale-105 transition-all duration-300 border border-blue-700 hover:border-accent" data-tooltip="¡Equipo completo a tu disposición!">
+                    <div class="text-center mb-4">
+                        <img src="https://kimi-web-img.moonshot.cn/img/medstarhealth-delivery.sitecorecontenthub.cloud/92c3da8b1601aae300ecf4f7ee64b1c9db10602c" 
+                             alt="Bonus Acompañamiento Profesional TVT" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <div class="bg-gray-800 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">ACOMPAÑAMIENTO PROFESIONAL</h4>
+                        <p class="text-gray-300 text-sm mb-4">Entrenadores, Fisioterapeutas y Nutricionistas a tu disposición</p>
+                        <div class="text-center">
+                            <span class="text-gray-400 line-through text-lg">Valorado en 100 USD C/U</span>
+                            <div class="bg-green-500 text-white font-bold px-4 py-2 rounded-lg inline-block mt-2 pulse-green">
+                                Hoy GRATIS
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bono 3: Comunidad Privada -->
+                <div class="exclusive-bonus-card bg-blue-900 rounded-lg shadow-2xl p-6 transform hover:scale-105 transition-all duration-300 border border-blue-700 hover:border-accent" data-tooltip="¡Únete a la comunidad exclusiva!">
+                    <div class="text-center mb-4">
+                        <img src="https://kimi-web-img.moonshot.cn/img/crunch.com/eb8a5beb096e5c9732a389b8df5f4b5718efa201.jpg" 
+                             alt="Bonus Comunidad Privada TVT" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <div class="bg-gray-800 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">ACCESO A LA COMUNIDAD PRIVADA TVT</h4>
+                        <p class="text-gray-300 text-sm mb-4">Conéctate con +132,700 personas en transformación</p>
+                        <div class="text-center">
+                            <div class="bg-orange-500 text-white font-bold px-4 py-2 rounded-lg inline-block mt-2">
+                                <span class="mr-1">⭐</span>INVALUABLE
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Texto final motivacional -->
+            <div class="text-center max-w-4xl mx-auto">
+                <p class="text-xl md:text-2xl text-white font-semibold mb-6">
+                    ¿FÍSICAMENTE CÓMO TE GUSTARÍA ESTAR? Logra pasar del sobrepeso al cuerpo sin grasa. ¡Ahora! Al entrar hoy, esto es todo lo que recibirás
+                </p>
+                
+                <!-- Badge de urgencia -->
+                <div class="inline-block bg-red-600 text-white font-bold px-6 py-3 rounded-full text-lg mb-8 animate-pulse">
+                    ¡Exclusivo por Tiempo Limitado!
+                </div>
+
+                <!-- CTA Final -->
+                <div class="mt-8">
+                    <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-bonos-exclusivos" 
+                       class="inline-block bg-accent hover:bg-accent-dark text-white font-bold text-xl md:text-2xl py-5 px-12 rounded-lg shadow-2xl transition-transform transform hover:scale-105 pulse-animation">
+                        ¡Aprovecha Estos Bonos Exclusivos Ahora!
+                    </a>
+                </div>
+
+                <!-- Nota de valor agregado -->
+                <div class="mt-6 text-gray-300">
+                    <p class="text-sm">
+                        <span class="text-yellow-300 font-semibold">Elevando tu transformación con +132,700 personas</span> que ya están cambiando sus vidas
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-100 py-16">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-white rounded-lg shadow-xl p-8 md:flex items-center gap-8">
+                <div class="flex-shrink-0 text-center mb-6 md:mb-0 md:mx-0 mx-auto">
+                    <div class="guarantee-badge">
+                        <span class="days">7</span>
+                        DÍAS
+                        <span>DE GARANTÍA</span>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-black text-primary">Prueba TVT Sin Ningún Riesgo</h3>
+                    <p class="mt-4 text-gray-700 text-lg">Estamos tan seguros del poder del Método TVT que te ofrecemos una garantía de satisfacción total de 7 días. Si por cualquier motivo sientes que no es para ti, nos envías un correo y te devolvemos el 100% de tu inversión. Sin preguntas, sin complicaciones. <strong class="text-gray-900">El riesgo es todo nuestro.</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <img src="https://placehold.co/150x50/2A4D8D/FFFFFF?text=Logo+Harvard" alt="Harvard" class="h-12 mx-auto md:mx-0 mb-4" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';">
+                    <h3 class="text-2xl font-black text-primary mb-3">Basado en Ciencia, No en Mitos</h3>
+                    <p class="text-gray-700">El Método TVT se basa en principios de <strong class="text-gray-900">neuroalimentación y alimentación consciente</strong>, estudiados por instituciones como Harvard. Aprenderás a reprogramar tu cerebro para eliminar la ansiedad por la comida y activar la quema de grasa natural de tu cuerpo.</p>
+                </div>
+                <div class="text-center md:text-left">
+                     <img src="https://placehold.co/150x150/CCCCCC/FFFFFF?text=Foto+Andrea+Valdiri" alt="Andrea Valdiri" class="h-24 w-24 rounded-full mx-auto md:mx-0 mb-4" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';">
+                    <h3 class="text-2xl font-black text-primary mb-3">Confiado por Celebridades</h3>
+                    <p class="text-gray-700">"SantiFit me ayudó a recuperar mi figura. ¡Es el mejor!" - <strong class="text-gray-900">Andrea Valdiri</strong>. No solo ella, miles de personas confían en el método que ha demostrado resultados una y otra vez. Tú puedes ser la siguiente historia de éxito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-black text-center text-gray-800 mb-4">PREGUNTAS FRECUENTES</h2>
+            <p class="text-lg text-center text-gray-600 mb-12">Tipo de preguntas que posiblemente te estés haciendo ahora...<br>¡Aquí están las respuestas!</p>
+
+            <div id="faq-accordion" class="space-y-4">
+                
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Cuál es la duración del Reto?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>El Reto tiene una duración de 30 días.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Puedo bajar más de 5 kg?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Si, de hecho tenemos miles de casos registrados de personas que han logrado bajar mucho más que 5 kg de sobrepeso y eliminar grasa corporal, obteniendo el cuerpo que desean.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Por qué funcionará para mí?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>La metodología TVT ha funcionado en más de 120.000 personas a nivel mundial, ha funcionado tanto en personas famosas, celebridades, influencers, como en personas comunes y corrientes. ¿Por qué razón no funcionará para ti?</p>
+                    </div>
+                </div>
+
+                 <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Necesito comprar equipo para entrenar?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>No, dentro de la metodología encontrarás en esto una excusa, ya que podrás utilizar herramientas que incluso ya tienes en tu casa.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>Tengo una lesión o mala condición física, ¿puedo unirme?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Por supuesto, nuestra metodología funciona para todo tipo de persona sin importar su condición física, adicionalmente tendrás acceso a un fisioterapeuta al que podrás consultar y resolver dudas sobre este asunto.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Tengo que dejar de comer o pasar hambre?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>No, la metodología TVT funciona claramente porque tiene cero restricción, y si mucha conciencia. No se trata de dejar de comer, es aprender a comer.</p>
+                    </div>
+                </div>
+                
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Tengo que tener experiencia previa?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Esto es lo mejor del método TVT, que es adaptado según tu nivel de experiencia, este programa es para quien nunca ha entrenado antes como para quien tiene experiencia haciéndolo.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>No tengo disciplina, ¿qué pasa si fallo?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Justamente es la razón por la que es un RETO, para que te retes a ti mismo(a) de que puedes lograr lo que sea que te propongas. Contarás con el apoyo de todo un equipo y el de una comunidad enorme para que puedas alcanzarlo.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿El reto es solo para personas que quieren bajar de peso?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>No, es para cualquier persona que quiera transformar su vida, que está cansado(a) de probar programas, cursos, o incluso dietas que no funcionan. Aquí sí te vas a transformar.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Qué pasa si el método falla?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>No, el método no falla, fallan las personas. Ha sido probado por 120.000 personas, influencers, famosos, celebridades. Si fuera un producto que no funciona, ¿crees que me expondría con personas tan reconocidas públicamente?</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>¿Tengo alguna garantía si no me gusta?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Te puedo garantizar que el método no falla, funciona. Sin embargo hemos habilitado una garantía de 7 días posteriores a tu compra donde si no es para ti te devuelvo el 100% tu dinero.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>No tengo mucho tiempo, ¿cuánto dura el entrenamiento?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>¿Cuántos kg quieres perder? Esta metodología se adapta fácilmente a tu vida cotidiana con sesiones cortas y flexibilidad. Invertir unos minutos al día puede marcar la diferencia sin afectar tu tiempo.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>Mi entorno no me apoya, ¿qué hago?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Tal vez tu familia te va a decir que no puedes, tus "amistades", pero no importa. muchas personas que se sentían igual descubrieron que nuestro programa no solo transforma el cuerpo, sino también la autoconfianza.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-300 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-5 flex justify-between items-center font-semibold text-lg text-gray-800 hover:bg-gray-100 focus:outline-none">
+                        <span>Ya he probado otros programas y no me funcionaron, ¿por qué este sí?</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-answer p-5 bg-white text-gray-700 hidden">
+                        <p>Entiendo tu desconfianza, y más si antes ya has invertido dinero en otros programas. Pero piénsalo así, si ninguno te ha funcionado es por que quizá todos hacen lo mismo, y mi método es diferente por eso te garantizo resultados diferentes, prueba de eso son las centenas de miles de resultados a nivel mundial que respaldan esta metodología.</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-faq" class="inline-block bg-accent hover:bg-accent-dark text-white font-bold text-xl py-4 px-10 rounded-lg shadow-lg transition-transform transform hover:scale-105">
+                    ¡Resuelve Tus Dudas y Únete Hoy!
+                </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="relative bg-primary text-white py-20 md:py-32 text-center">
+         <div class="absolute inset-0 z-0">
+            <img src="DSC02240.jpg" alt="Hombre celebrando su transformación" class="w-full h-full object-cover opacity-20" onerror="this.onerror=null;this.src='httpsG://placehold.co/1920x1080/000000/FFFFFF?text=Error+CTA+Final';">
+        </div>
+        <div class="relative z-10 container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl md:text-5xl font-black uppercase">¡Tu Transformación de 30 Días Comienza AHORA!</h2>
+            <p class="mt-4 text-lg md:text-xl text-gray-200 max-w-2xl mx-auto">No postergues más la vida que mereces. La decisión que tomes hoy definirá tu futuro. ¿Estás listo/a?</p>
+            <p class="mt-6 text-yellow-300 font-bold text-xl">¡Últimas horas con 93% de Descuento!</p>
+            <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-final" class="mt-8 inline-block bg-accent hover:bg-accent-dark text-white font-bold text-xl md:text-2xl py-5 px-12 rounded-lg shadow-lg transition-transform transform hover:scale-105 pulse-animation">
+                ¡SÍ, QUIERO TRANSFORMARME AHORA!
+            </a>
+        </div>
+    </section>
+    
+    <footer class="bg-gray-800 text-white text-center py-8">
+        <img src="SIN FONDO-17.png" alt="Método TVT Logo" class="h-12 mx-auto mb-6" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';">
+        <p>&copy; 2024 Método TVT. Todos los derechos reservados.</p>
+        <p class="text-sm text-gray-400 mt-2">Este sitio no está afiliado a Facebook. Facebook es una marca registrada de Meta, Inc.</p>
+    </footer>
+
+    <div id="exit-intent-popup" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-50 opacity-0 transform scale-95 pointer-events-none transition-all duration-300">
+        <div class="bg-white rounded-lg shadow-2xl max-w-lg w-full text-center p-8 relative transform transition-all duration-300 scale-95" id="popup-content">
+            <button id="close-popup" class="absolute top-2 right-2 text-gray-500 hover:text-gray-800 text-3xl">&times;</button>
+            
+            <img src="SIN FONDO-16.png" alt="Método TVT Logo" class="h-10 mx-auto mb-4" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';">
+
+            <h2 class="text-3xl font-black text-primary mb-2">¡ESPERA!</h2>
+            <p class="text-lg text-gray-700 mb-4">¿Seguro/a que quieres irte sin la oportunidad de transformar tu vida con un <strong class="text-accent">93% de DESCUENTO</strong>?</p>
+            <p class="text-gray-600 mb-6">Esta oferta desaparece en... <strong id="popup-timer" class="text-red-500 text-lg">10:00</strong></svg></p>
+            <a href="https://pay.hotmart.com/U82739956T?checkoutMode=10&src=organic-popup" class="inline-block bg-accent hover:bg-accent-dark text-white font-bold text-xl py-4 px-10 rounded-lg shadow-lg pulse-animation">
+                ¡OK, QUIERO MI DESCUENTO!
+            </a>
+            <button id="close-popup-alt" class="block w-full text-center text-gray-500 mt-4 text-sm hover:underline">No, gracias. Prefiero seguir igual.</button>
+        </div>
+    </div>
+
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        
+        // --- LÓGICA DEL TEMPORIZADOR (COUNTDOWN) ---
+        const countdownEl = document.getElementById('countdown');
+        if (countdownEl) {
+            const hoursToExpire = parseInt(countdownEl.dataset.expire, 10) || 24;
+            let expirationTime = localStorage.getItem('tvt_countdown_expire');
+            if (!expirationTime || new Date().getTime() > expirationTime) {
+                expirationTime = new Date().getTime() + hoursToExpire * 60 * 60 * 1000;
+                localStorage.setItem('tvt_countdown_expire', expirationTime);
+            }
+
+            const updateCountdown = (el, expiry) => {
+                const now = new Date().getTime();
+                const distance = expiry - now;
+
+                if (distance < 0) {
+                    el.innerHTML = "<span>00</span>:<span>00</span>:<span>00</span>:<span>00</span>";
+                    return false;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                
+                const format = (num) => num.toString().padStart(2, '0');
+                
+                if (days > 0) {
+                    el.innerHTML = `<span>${format(days)}</span>:<span>${format(hours)}</span>:<span>${format(minutes)}</span>:<span>${format(seconds)}</span>`;
+                } else {
+                     el.innerHTML = `<span>${format(hours)}</span>:<span>${format(minutes)}</span>:<span>${format(seconds)}</span>`;
+                }
+                return true;
+            };
+            
+            if (updateCountdown(countdownEl, expirationTime)) {
+                setInterval(() => updateCountdown(countdownEl, expirationTime), 1000);
+            }
+        }
+
+        // --- LÓGICA DEL CARRUSEL CON SWIPER.JS ---
+        if (typeof Swiper !== 'undefined') {
+            const swiper = new Swiper('.testimonial-swiper', {
+                loop: true,
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                slidesPerView: 1,
+                spaceBetween: 30,
+            });
+        }
+        
+        // --- LÓGICA DEL ACORDEÓN DE PREGUNTAS FRECUENTES (FAQ) ---
+        const faqAccordion = document.getElementById('faq-accordion');
+        if (faqAccordion) {
+            const questions = faqAccordion.querySelectorAll('.faq-question');
+            questions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    const icon = question.querySelector('svg');
+                    
+                    const isOpen = !answer.classList.contains('hidden');
+                    
+                    // Cierra todas
+                    faqAccordion.querySelectorAll('.faq-answer').forEach(ans => {
+                        ans.classList.add('hidden');
+                        ans.previousElementSibling.querySelector('svg').classList.remove('rotate-180');
+                    });
+
+                    // Abre la actual si estaba cerrada
+                    if (!isOpen) {
+                        answer.classList.remove('hidden');
+                        icon.classList.add('rotate-180');
+                    }
+                });
+            });
+        }
+
+        // --- LÓGICA DEL POP-UP DE INTENCIÓN DE SALIDA (MEJORADO) ---
+        const popup = document.getElementById('exit-intent-popup');
+        const popupContent = document.getElementById('popup-content');
+        const closePopupBtn = document.getElementById('close-popup');
+        const closePopupAltBtn = document.getElementById('close-popup-alt');
+        const popupTimerEl = document.getElementById('popup-timer');
+        let popupShown = false;
+        let popupTimerExpiry;
+
+        const startPopupTimer = () => {
+            popupTimerExpiry = new Date().getTime() + 10 * 60 * 1000; // 10 minutos
+            const updatePopupTimer = () => {
+                const now = new Date().getTime();
+                const distance = popupTimerExpiry - now;
+                if (distance < 0) {
+                    popupTimerEl.innerHTML = "00:00";
+                    clearInterval(popupInterval);
+                    return;
+                }
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                popupTimerEl.innerHTML = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            };
+            const popupInterval = setInterval(updatePopupTimer, 1000);
+            updatePopupTimer();
+        };
+
+        const showPopup = () => {
+            if (popupShown) return;
+            popup.classList.remove('opacity-0', 'pointer-events-none');
+            popupContent.classList.remove('scale-95');
+            popupShown = true;
+            startPopupTimer();
+        };
+
+        const hidePopup = () => {
+            popupContent.classList.add('scale-95');
+            popup.classList.add('opacity-0', 'pointer-events-none');
+        };
+
+        document.addEventListener('mouseout', (e) => {
+            if (e.clientY <= 0) {
+                showPopup();
+            }
+        });
+
+        closePopupBtn.addEventListener('click', hidePopup);
+        closePopupAltBtn.addEventListener('click', hidePopup);
+        popup.addEventListener('click', (e) => {
+            if (e.target === popup) {
+                hidePopup();
+            }
+        });
+
+        // --- LÓGICA DEL HEADER FIJO ---
+        const stickyHeader = document.getElementById('sticky-header');
+        if (stickyHeader) {
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 200) {
+                    stickyHeader.classList.remove('-translate-y-full');
+                } else {
+                    stickyHeader.classList.add('-translate-y-full');
+                }
+            });
+        }
+    });
+    </script>
+</body>
+</html>
